@@ -1,23 +1,18 @@
-# Практическая работа 6 — FastAPI и Pydantic
+Практическая работа № 6. Создание API на FastAPI
+В этой работе реализован API для работы с оценками студентов и книгами. Оценки и книги хранятся в списках Python, пока запущен сервер. После перезапуска данные, добавленные во время работы, пропадают.
 
-API хранит оценки студентов и книги в обычных списках Python. Данные не сохраняются после перезапуска.
-
-**Технологии:** Python, FastAPI, Pydantic, Uvicorn.
-
-Создание и активация окружения:-
-
-```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-В macOS/Linux используйте `source .venv/bin/activate`.
-
-Запуск сервера:
-
-```sh
+Стек проекта — Python, FastAPI, Pydantic и Uvicorn.
+Подготовка к запуску
+1. Откройте терминал в папке проекта и создайте виртуальное окружение.
+   python -m venv .venv
+2. Активируйте окружение командой для вашей операционной системы.
+   Windows (PowerShell)
+   .\.venv\Scripts\Activate.ps1
+   
+   macOS и Linux
+   source .venv/bin/activate
+3. Установите зависимости проекта.
+   pip install -r requirements.txt
+Запуск сервера и проверка API
+Запустите сервер на порту 8000. Параметр --reload автоматически перезапускает сервер при изменении кода.
 uvicorn main:app --reload --port 8000
-```
-
-Swagger UI: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs).
